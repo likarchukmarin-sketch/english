@@ -19,7 +19,7 @@
                 noticeHours: 4,                               /* попередити не пізніше ніж за N годин */
                 noShowMinutes: 15,                            /* неявка без зв'язку протягом N хвилин */
                 packs: {
-                    4:  { validity: '4 тижні',  rhythm: 'по 1 заняттю на тиждень', alt: 'Для швидшого старту можливий інтенсив: 2 тижні, по 2 заняття на тиждень.', reschedule: 2, cancel: 0 },
+                    4:  { validity: '4 тижні',  rhythm: 'по 1 заняттю на тиждень', reschedule: 2, cancel: 0 },
                     8:  { validity: '4 тижні',  rhythm: 'по 2 заняття на тиждень', reschedule: 2, cancel: 2 },
                     12: { validity: '4 тижні',  rhythm: 'по 3 заняття на тиждень', reschedule: 2, cancel: 2 }
                 }
